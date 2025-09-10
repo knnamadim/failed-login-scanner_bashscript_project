@@ -19,12 +19,8 @@ A simple Bash script to detect and report failed login attempts on Linux systems
 ---
 
 ## Usage
-
-1. **Clone the repository:**
-
-- git clone https://github.com/YOUR_USERNAME/failed-login-scanner.git
+1. Clone the repository: git clone https://github.com/YOUR_USERNAME/failed-login-scanner.git
 cd failed-login-scanner
-
 2. Make the script executable: chmod +x failed_login_scanner.sh
 3. Run the script: ./failed_login_scanner.sh
 4. Check the report: By default, the report is written to ./loginreport.txt. You can change the path by editing the REPORT_FILE variable in the script.
